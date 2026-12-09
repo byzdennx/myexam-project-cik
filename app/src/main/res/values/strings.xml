@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">MyExam Student</string>
+    <string name="access_key_subtitle">Gerbang Verifikasi Sekolah</string>
+    <string name="access_key_title">Kode Akses Sekolah</string>
+    <string name="access_key_description">Masukkan Kode Akses resmi yang diberikan oleh admin sekolah untuk menghubungkan aplikasi ke server ujian sekolah Anda.</string>
+    <string name="access_key_label">Kode Akses</string>
+    <string name="access_key_placeholder">MYX-8K4P2M9Q</string>
+    <string name="access_key_submit">Verifikasi Kode Akses</string>
+    <string name="access_key_error_empty">Kode akses sekolah wajib diisi.</string>
+    <string name="access_key_error_invalid">Kode akses sekolah tidak valid atau tidak ditemukan.</string>
+
+    <string name="login_title">Masuk Siswa</string>
+    <string name="login_school_connected">Terhubung ke server sekolah</string>
+    <string name="login_change_school">Ganti Sekolah</string>
+    <string name="login_username_label">Username / NISN</string>
+    <string name="login_password_label">Kata Sandi</string>
+    <string name="login_submit">Masuk</string>
+    <string name="login_error_empty">Username / NISN dan kata sandi wajib diisi.</string>
+
+    <string name="home_title">Beranda Peserta</string>
+    <string name="home_logout">Keluar</string>
+    <string name="home_logout_confirm_title">Keluar dari Akun?</string>
+    <string name="home_logout_confirm_message">App Pinning akan dilepaskan secara sah dan Anda akan kembali ke halaman Masuk Siswa.</string>
+    <string name="home_join_title">Gabung Ruang Ujian</string>
+    <string name="home_room_token_label">Token Ruang Ujian</string>
+    <string name="home_room_token_hint">6 karakter huruf atau angka</string>
+    <string name="home_join_button">Masuk Ruang Ujian</string>
+    <string name="home_status_connected">Terhubung</string>
+    <string name="home_status_disconnected">Koneksi Terputus</string>
+    <string name="home_status_checking">Memeriksa koneksi…</string>
+    <string name="home_pinning_active">App Pinning &amp; Anti-Floating aktif</string>
+    <string name="home_pinning_inactive">App Pinning belum aktif — ketuk untuk mengaktifkan</string>
+    <string name="home_pinning_activate_action">Aktifkan</string>
+
+    <string name="exam_exit_button">Keluar</string>
+    <string name="exam_submit_button">Kumpulkan</string>
+    <string name="exam_prev_button">Sebelumnya</string>
+    <string name="exam_next_button">Berikutnya</string>
+    <string name="exam_finish_button">Kumpulkan Ujian</string>
+    <string name="exam_nav_title">Navigasi Soal</string>
+    <string name="exam_true_label">Benar</string>
+    <string name="exam_false_label">Salah</string>
+    <string name="exam_submit_confirm_title">Kumpulkan Ujian Sekarang?</string>
+    <string name="exam_exit_confirm_title">Keluar dari Ruang Ujian?</string>
+    <string name="exam_exit_confirm_message">Perhatian: Tindakan keluar sebelum mengumpulkan ujian akan dicatat dan dilaporkan ke pengawas. Lanjutkan keluar?</string>
+
+    <string name="security_violation_title">Peringatan Keamanan Ujian</string>
+    <string name="security_acknowledge_button">Saya Kembali ke Ujian</string>
+    <string name="security_multiwindow_message">Mode layar terbagi (Split-Screen) atau Picture-in-Picture dilarang selama sesi ujian.</string>
+    <string name="security_floating_message">Aplikasi mengambang atau overlay terdeteksi di atas layar ujian. Tutup seluruh jendela mengambang untuk melanjutkan.</string>
+
+    <string name="result_title">Ujian Selesai</string>
+    <string name="result_auto_submitted_badge">Dikumpulkan Otomatis (Waktu Habis)</string>
+    <string name="result_force_submitted_badge">Dihentikan oleh Pengawas</string>
+    <string name="result_back_home">Kembali ke Beranda</string>
+
+    <string name="nav_home">Beranda</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="nav_developer">Developer</string>
+
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_section_profile">Profil Peserta</string>
+    <string name="settings_section_permissions">Semua Izin Aplikasi</string>
+    <string name="settings_section_danger">Zona Berbahaya</string>
+    <string name="settings_open_os_permissions">Buka Pengaturan Izin Android</string>
+    <string name="settings_release_pinning">Lepas App Pinning</string>
+    <string name="settings_reset_school">Reset Server &amp; Kode Akses</string>
+    <string name="settings_reset_school_confirm_title">Reset Server &amp; Kode Akses?</string>
+    <string name="settings_reset_school_confirm_message">Seluruh data sesi login, kode akses, dan alamat server sekolah akan dihapus dari perangkat ini.</string>
+
+    <string name="developer_title">Developer</string>
+    <string name="developer_alias">EpannXD</string>
+    <string name="developer_real_name">Deandri Epan Siburian</string>
+    <string name="developer_tiktok_handle">\@its.epand_</string>
+    <string name="developer_instagram_handle">\@its.epand_</string>
+</resources>

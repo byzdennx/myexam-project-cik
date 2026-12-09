@@ -1,0 +1,6 @@
+{
+  "name": "MyExam Student",
+  "description": "Klien ujian online resmi untuk terhubung ke backend myexam-server dengan pengamanan ruang ujian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
